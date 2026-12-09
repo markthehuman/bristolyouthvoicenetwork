@@ -3579,8 +3579,8 @@ input, select, textarea {
 		}
 
 			#header .logo:hover {
-				border-color: #18bfef !important;
-				color: #18bfef !important;
+				border-color: #212931 !important;
+				color: #212931 !important;
 			}
 
 		@media screen and (max-width: 980px) {
